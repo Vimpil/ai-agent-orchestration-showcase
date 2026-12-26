@@ -3,7 +3,7 @@
 Seven OpenCode agent definitions derived from the third-party project
 `gmarland/local-coder` (MIT, Copyright (c) 2026 local-coder contributors).
 They are configuration, not executable code: each file is YAML front matter plus
-a prompt body. See `../THIRD_PARTY_NOTICES.md` and `../LICENSE_PENDING.md`.
+a prompt body. See `../THIRD_PARTY_NOTICES.md` and `../LICENSING.md`.
 
 The additional `light.md` file in this directory is **not** derived from
 `local-coder`. It is the restricted primary agent used by `bin/mode-a` and is

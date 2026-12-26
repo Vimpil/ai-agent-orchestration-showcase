@@ -14,7 +14,7 @@ parts:
 The recorded-run artifacts (`.bootstrap/` JSON envelopes) are **excluded from
 this public release**. They are recorded workflow artifacts whose ownership and
 applicable rights have not been verified, and no custom reuse grant is made for
-them (see `../../LICENSING.md` and `../../LICENSE_PENDING.md`).
+them (see `../../LICENSING.md`).
 
 The harness's plan-mutation behaviour is still described here for context: a
 two-step plan (create `greet.py`, create `test_greet.py`) grew to three

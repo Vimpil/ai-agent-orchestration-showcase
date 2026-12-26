@@ -362,7 +362,6 @@ unverified component was executed.
 
 - `THIRD_PARTY_NOTICES.md`
 - `PUBLICATION_MANIFEST.md`
-- `LICENSE_PENDING.md`
 
 **Proves**
 
@@ -456,8 +455,8 @@ If the `bootstrap` binary is not available:
     Copyright (c) 2026 local-coder contributors). Only the machine-specific
     model alias changed.
 - **Showcase-specific work**
-  - `sandbox/`, `bin/`, `docs/`, `examples/`, root-level files, and
-    `agents/light.md` are showcase material. They have no root reuse license;
-    see `LICENSE_PENDING.md`.
+  - `sandbox/`, `bin/`, `docs/`, `examples/` and root-level files are showcase
+    material under the MIT license. `agents/light.md` is not covered; see
+    `LICENSING.md`.
   - The recorded run is real evidence of the harness's own reports, not an
     independent repository verification, and it was not re-executed.

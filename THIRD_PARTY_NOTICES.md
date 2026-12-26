@@ -1,8 +1,8 @@
 # Third-party notices
 
 This showcase contains components derived from third-party projects. Those
-components retain their own licenses and copyright notices; they are not covered
-by any license that may later be chosen for the rest of this repository.
+components retain their own licenses and copyright notices; they are not replaced
+by the license of the rest of this repository.
 
 ## `orchestrator/` — Rust orchestrator
 
@@ -64,11 +64,4 @@ SOFTWARE.
 
 ## Showcase-specific components
 
-The remaining showcase material (`sandbox/`, `bin/`, `docs/`, `examples/`,
-root-level files, and any showcase-specific configuration) is not covered by the
-MIT licenses above. No root reuse license is granted for it; see `LICENSING.md`
-and `LICENSE_PENDING.md`.
-
-Recorded workflow artifacts under `examples/sample-workflow/recorded-run/` are
-excluded from all redistributed copies (public and private) until ownership and
-applicable rights are verified. No custom reuse grant is made for them.
+The terms for the rest of the repository are in `LICENSING.md`.

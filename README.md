@@ -175,12 +175,9 @@ recorded run.
 - `agents/*.md` prompt bodies (seven files) are derived from
   `gmarland/local-coder` (MIT, Copyright (c) 2026 local-coder contributors).
   They are not presented as original work by the showcase owner.
-- `sandbox/`, `bin/`, `docs/`, `examples/`, and root-level showcase files have
-  no reuse license pending owner confirmation of rights. See `LICENSING.md`,
-  `LICENSE_PENDING.md`, and `THIRD_PARTY_NOTICES.md`.
-- Recorded workflow artifacts (`examples/sample-workflow/recorded-run/*.json`)
-  are excluded from all redistributed copies until ownership and applicable
-  rights are verified.
+- `sandbox/`, `bin/`, `docs/`, `examples/` and root-level showcase files are
+  under the [MIT license](LICENSE). `agents/light.md` and `agents/README.md`
+  are not covered. See [LICENSING.md](LICENSING.md).
 
 ## Current limitations
 
@@ -199,11 +196,6 @@ recorded run.
 - **Environment-specific defaults.** Toolchain layout, the conservative `/home`
   project deny list, and example model names are inherited from the original host
   and must be adapted. See "Model configuration".
-- **No operative license has been published for the showcase as a whole.** A
-  licensing policy has been approved in principle (see
-  [LICENSING.md](LICENSING.md) and [LICENSE_PENDING.md](LICENSE_PENDING.md)),
-  but it is not yet implemented as license text, and recorded workflow
-  artifacts are excluded from redistribution.
 
 ## Installation prerequisites
 
@@ -260,7 +252,5 @@ included file is accounted for in
 [PUBLICATION_MANIFEST.md](PUBLICATION_MANIFEST.md), including its source,
 adaptation and verification status.
 
-Licensing and release-readiness information is in
-[LICENSING.md](LICENSING.md), [LICENSE_PENDING.md](LICENSE_PENDING.md), and
-[RELEASE_READINESS.md](RELEASE_READINESS.md). The repository has no general
-project-wide license; see `LICENSING.md`.
+Licensing is described in [LICENSING.md](LICENSING.md); release checks are in
+[RELEASE_READINESS.md](RELEASE_READINESS.md).
