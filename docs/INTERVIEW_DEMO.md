@@ -354,8 +354,8 @@ unverified component was executed.
 **Interviewer should observe**
 
 - Upstream-derived components and their licenses are identified.
-- Showcase-specific components carry no reuse license for this release; a custom
-  license may be considered in a future release.
+- Showcase-specific material is under the MIT license; `LICENSING.md` lists the
+  exceptions.
 - The manifest records verification status for each file.
 
 **Demonstrates**
