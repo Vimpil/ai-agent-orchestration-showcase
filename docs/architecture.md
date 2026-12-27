@@ -12,7 +12,7 @@ boundary that was built around them.
 | Specialist role definitions | `agents/` | Seven OpenCode agent definitions (orchestrator, explorer, planner, researcher, coder, verifier, reviewer) with role-scoped tool permissions. |
 | Execution boundary | `sandbox/`, `bin/autonomous` | A Bubblewrap sandbox: disposable snapshot, mount/network namespaces, allowlisted Ollama and git proxies, deny-by-default OpenCode permissions. |
 | Mode launchers | `bin/mode-a`, `bin/mode-b`, `bin/mode-c` | Thin entry points for three host-execution modes (A/B transitional, C drives the Rust orchestrator). |
-| Recorded example | `examples/sample-workflow/` | Real `.bootstrap/` artifacts from an actual orchestrator run. |
+| Sample workflow | `examples/sample-workflow/` | How to run the loop on a small specification. |
 
 ## Two orchestration approaches
 
@@ -20,7 +20,7 @@ boundary that was built around them.
 for state. A spec becomes a `Plan`; the loop executes one `Step` at a time and
 asks a supervising model to `continue`, `insert`, `skip`, or `stop`. All context
 is passed explicitly in each prompt, so orchestration control flow and state handling are deterministic and resumable
-(`.bootstrap/state.json`); the LLM-generated plans, execution results, and reviews are not. This is the approach that produced the recorded run.
+(`.bootstrap/state.json`); the LLM-generated plans, execution results, and reviews are not.
 
 **2. Config-driven role delegation (`agents/`).** OpenCode's own subagent
 mechanism is configured with a primary orchestrator and six specialists. The
@@ -28,7 +28,7 @@ orchestrator classifies a change (trivial / standard / complex / domain) and
 delegates through the role hierarchy. Permissions are enforced by OpenCode's
 configuration, not only by prompt text.
 
-These are alternatives, not layers: the recorded run used approach 1; the role
+These are alternatives, not layers: approach 1 is the Rust loop, and the role
 files are the configuration for approach 2.
 
 ## Data flow (code-owned loop)

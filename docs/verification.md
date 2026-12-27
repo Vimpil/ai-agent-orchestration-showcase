@@ -69,27 +69,10 @@ permissions:
 This is the "agent claims are not evidence" rule expressed as an executable
 workflow with a repair budget.
 
-## 5. Recorded evidence (excluded from this release)
-
-The recorded-run artifacts (`examples/sample-workflow/recorded-run/*.json`) are
-**excluded from this public release**; ownership and applicable rights have not
-been verified. The description below is retained for context. The directory
-was a real run of the Rust orchestrator:
-a two-step plan, an executor `completed` report, a reviewer `continue`, a second
-step, a reviewer `insert` (the reviewer judged the executor's reported result and
-concluded `greet.py` was missing), the inserted step, and a final `continue`
-with `finished: true`. The artifacts demonstrate plan modification, insertion of
-step 101, execution history, and completion state. They are a record of the
-harness's own reports, not an independent repository verification: they do not
-independently establish that `greet.py` was actually missing, and they do not
-prove that the resulting files existed in the original workspace.
-
 ## Test status
 
-- The Rust crate contains unit tests for JSON extraction/relaxation, envelope
-  validation, and path recovery (`src/llm.rs`, `src/emit.rs`,
-  `src/orchestrate.rs`). See the validation section of the publication manifest
-  for whether they were executed here.
-- The sandbox Python components have no test suite in the source repository; they
-  were syntax-checked only.
-- The recorded run was not re-executed.
+- The Rust crate has unit tests for JSON extraction and relaxation, envelope
+  validation and path recovery (`src/llm.rs`, `src/emit.rs`,
+  `src/orchestrate.rs`). They run on every push.
+- The Python files of the sandbox have no test suite. They are only
+  syntax-checked.

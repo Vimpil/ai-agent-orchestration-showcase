@@ -166,5 +166,4 @@ local-agent workspace, with the following presentation-only changes:
   relative.
 
 The orchestration source (`src/`) is functionally unchanged apart from comment
-edits that removed private paths. See `../PUBLICATION_MANIFEST.md` for the
-file-by-file record.
+edits that removed private paths.

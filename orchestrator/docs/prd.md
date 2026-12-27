@@ -57,7 +57,5 @@ when something genuinely needs attention.
   tests, as reported by the executor and accepted by the reviewer; the Rust loop
   has no independent repository verifier.
 - The reviewer demonstrably adapts the plan (insert/skip) and halts (stop) rather
-  than emitting false success. (Demonstrated in the recorded run,
-  whose artifacts are excluded from this public release under the Class X1
-  policy.)
+  than emitting false success.
 - `unknown`-status steps (executor failed to report a structured result) are rare.

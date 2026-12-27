@@ -67,7 +67,7 @@ global/project configuration can still change the permission posture.
 ## Verified vs not verified
 
 **Inspected only.** Neither `bin/autonomous` nor the `sandbox/` primitives were
-executed while preparing this showcase. The original implementation was written
+executed for this repository. The original implementation was written
 for a specific host layout and was not re-run in this environment. The public
 adaptation parameterizes host paths but has not been validated end-to-end.
 

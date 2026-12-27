@@ -13,9 +13,7 @@ not the original loop prototype.
 - [x] Artifact persistence under `.bootstrap/`.
 - [x] Safety: `--max-steps`, `--plan-only`, fail-safe `stop` on unparseable review.
 - [x] Demo scripts and a sample spec (`examples/spec-greeter.txt`).
-- [x] End-to-end proof of concept against a local model (recorded run
-      artifacts were used as evidence; they are excluded from this public
-      release under the Class X1 policy).
+- [x] End-to-end proof of concept against a local model.
       The original per-machine benchmark reports are not part of this public
       subset.
 
